@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy · Marco Caporaletti</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-name mono"><a href="index.html">M. CAPORALETTI</a></div>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html#chi-sono">Chi sono</a>
+    <a href="index.html#method">Metodo</a>
+    <a href="index.html#work">Lavori</a>
+    <a href="index.html#extra">Extra</a>
+    <a href="index.html#contact">Contatti</a>
+  </div>
+  <button class="nav-toggle" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+</nav>
+
+<main class="wrap">
+  <div style="padding-top:110px;">
+    <a class="back-link mono" href="index.html">← Torna al portfolio</a>
+  </div>
+
+  <div class="project-hero">
+    <h1 class="project-title display" data-reveal>Privacy e cookie</h1>
+    <p class="project-lead" data-reveal>Questo sito è un portfolio personale e raccoglie il meno possibile. Qui spiego in modo semplice cosa succede ai tuoi dati quando lo visiti o mi scrivi.</p>
+  </div>
+
+  <div class="project-section" data-reveal>
+    <h2 class="display">Chi è il titolare</h2>
+    <p>Il titolare del trattamento è <span id="privacyOwner"></span>. Per qualsiasi richiesta sui tuoi dati puoi scrivere a <a data-site-email href="#"></a>.</p>
+  </div>
+
+  <div class="project-section" data-reveal>
+    <h2 class="display">Cosa il sito non fa</h2>
+    <p>Il sito non usa cookie, non usa strumenti di analisi o statistiche, non ha moduli di contatto e non carica contenuti da servizi esterni. Anche i caratteri tipografici sono ospitati sul sito stesso, così il tuo indirizzo IP non viene inviato a terzi per mostrarli.</p>
+  </div>
+
+  <div class="project-section" data-reveal>
+    <h2 class="display">Dati tecnici di navigazione</h2>
+    <p>Il fornitore che ospita il sito può registrare in automatico dati tecnici di accesso, come indirizzo IP, data e ora della visita, per garantire sicurezza e corretto funzionamento. Io non li uso per profilarti.</p>
+  </div>
+
+  <div class="project-section" data-reveal>
+    <h2 class="display">Se mi scrivi</h2>
+    <p>Se mi invii un'email, tratto il tuo indirizzo e il contenuto del messaggio solo per risponderti e, se nasce una collaborazione, per gestirla. La base giuridica è la tua richiesta: rispondere è necessario per darle seguito. Conservo i dati per il tempo necessario a questo scopo e agli eventuali obblighi di legge, e non li cedo a nessuno. La posta passa dal fornitore del mio servizio di posta elettronica, che ha una propria informativa.</p>
+  </div>
+
+  <div class="project-section" data-reveal>
+    <h2 class="display">Link ad altri siti</h2>
+    <p>I link ai social (Instagram, TikTok, LinkedIn, Behance, ArtStation) portano a siti di terzi, con le loro regole sulla privacy: da quel momento valgono quelle.</p>
+  </div>
+
+  <div class="project-section" data-reveal>
+    <h2 class="display">I tuoi diritti</h2>
+    <p>Puoi chiedermi in ogni momento di accedere ai tuoi dati, correggerli, cancellarli, limitarne il trattamento o opporti (artt. 15-22 del GDPR): scrivimi all'indirizzo qui sopra. Se ritieni che i tuoi dati siano trattati in modo scorretto, puoi presentare reclamo al <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
+  </div>
+
+  <div class="project-section" data-reveal>
+    <h2 class="display">Aggiornamenti</h2>
+    <p>Ultimo aggiornamento: 6 dicembre 2026. Se cambio qualcosa, per esempio aggiungendo strumenti di statistica o contenuti incorporati, aggiorno questa pagina.</p>
+  </div>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <p class="mono" style="color:var(--text-dim); font-size:13px; margin-bottom:18px;">Hai un progetto in mente?</p>
+    <h2 class="contact-big display"><a href="#" id="footerEmail"></a></h2>
+    <div class="footer-bottom">
+      <span><span id="footerCopy"></span> · <a href="privacy.html" class="footer-privacy">Privacy</a></span>
+      <div class="socials mono" id="footerSocials"></div>
+    </div>
+  </div>
+</footer>
+
+<script src="dati-sito.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

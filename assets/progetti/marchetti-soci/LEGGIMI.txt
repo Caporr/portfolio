@@ -1,0 +1,18 @@
+Carica qui questi file, con questi nomi esatti:
+
+- card.jpg      -> immagine per la card nella home (formato 4:3)
+- hero.jpg      -> immagine principale in cima alla case study
+- media-1.jpg   -> prima immagine della coppia affiancata
+- media-2.jpg   -> seconda immagine della coppia affiancata
+
+Dimensioni, peso e istruzioni complete: vedi GUIDA-IMMAGINI.txt
+nella cartella principale del sito.
+
+card.jpg viene mostrata automaticamente in home appena la carichi,
+senza bisogno di modificare nessun file.
+Le altre vanno inserite a mano nella pagina progetti/marchetti-soci.html
+(la guida ti mostra esattamente il codice da incollare).
+
+Puoi usare anche un video invece di una foto: rinomina il file
+con estensione .mp4 invece di .jpg (es. card.mp4). La guida
+spiega come collegarlo, sia per la card che per le altre.

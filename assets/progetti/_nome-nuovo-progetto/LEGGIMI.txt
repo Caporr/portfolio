@@ -1,0 +1,8 @@
+Questa è una cartella d'esempio.
+
+Quando crei un progetto nuovo:
+1. Duplica questa cartella e rinominala con lo slug del nuovo progetto
+   (es. "assets/progetti/il-mio-nuovo-progetto")
+2. Carica dentro card.jpg, hero.jpg, media-1.jpg, media-2.jpg
+3. Segui i passaggi 2, 3 e 4 di GUIDA-IMMAGINI.txt (nella cartella
+   principale del sito) per creare la pagina e aggiungerla all'elenco.

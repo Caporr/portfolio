@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marco Caporaletti · Communication & Product Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-name mono">M. CAPORALETTI</div>
+  <div class="nav-links" id="navLinks">
+    <a href="#chi-sono">Chi sono</a>
+    <a href="#method">Metodo</a>
+    <a href="#work">Lavori</a>
+    <a href="#extra">Extra</a>
+    <a href="#contact">Contatti</a>
+  </div>
+  <button class="nav-toggle" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+</nav>
+
+<header id="chi-sono">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="eyebrow"><span class="dot-live"></span> Studente di Communication Design, Politecnico di Torino</div>
+      <h1 data-reveal>Non mi interessa piacere a tutti, ma creare un design che si lascia <em>usare</em>, non solo guardare.</h1>
+      <p class="hero-sub" data-reveal>Studio Communication Design al Politecnico di Torino, con un interesse crescente per il Product Design. Mi muovo tra branding, interfacce e sistemi visivi, cercando sempre il punto in cui la comunicazione diventa prodotto.</p>
+      <div class="hero-meta" data-reveal>
+        <div><span class="num mono">01</span><span class="val">Communication Design</span></div>
+        <div><span class="num mono">02</span><span class="val">Product Design</span></div>
+        <div><span class="num mono">03</span><span class="val">Visual Identity</span></div>
+      </div>
+    </div>
+    <div class="hero-scene">
+      <div class="tools-box">
+        <div class="tools-frame" id="toolsFrame">
+          <span class="tools-frame-note" id="toolsFrameNote">Immagine in arrivo</span>
+        </div>
+        <div class="tools-icons" id="toolsIcons"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="method-section" id="method">
+  <div class="wrap">
+    <div class="method-grid">
+      <div class="method-box">
+        <div class="method-box-head">
+          <h2 class="display">Il mio metodo</h2>
+          <span class="count mono">4 fasi</span>
+        </div>
+        <div class="method-frame" id="methodFrame">
+          <!--
+            Quando l'animazione Blender è pronta, esportala come .mp4 (H.264, muto)
+            e mettila nella root del progetto, es. "metodo.mp4".
+            Poi aggiorna il <source> qui sotto con il percorso giusto.
+            Ogni step a sinistra ha un attributo data-time (in secondi): quando
+            uno step diventa attivo, lo script sposta il video a quel fotogramma
+            e lo mette in pausa lì (scatto fisso, non scrubbing continuo).
+          -->
+          <video id="methodVideo" muted playsinline preload="metadata">
+            <source src="metodo.mp4" type="video/mp4">
+          </video>
+          <span class="method-frame-note mono" id="methodFrameNote">Animazione in arrivo</span>
+        </div>
+      </div>
+
+      <div class="method-steps">
+        <div class="method-step active" data-time="0">
+          <span class="idx mono">01</span>
+          <h3 class="display">Ricerca</h3>
+          <p>Raccolgo contesto, brief, riferimenti e vincoli reali del progetto, prima ancora di disegnare qualcosa.</p>
+        </div>
+        <div class="method-step" data-time="3">
+          <span class="idx mono">02</span>
+          <h3 class="display">Interpretazione</h3>
+          <p>Trasformo quello che ho raccolto in una lettura chiara: cosa deve comunicare il progetto, e a chi.</p>
+        </div>
+        <div class="method-step" data-time="6">
+          <span class="idx mono">03</span>
+          <h3 class="display">Progettazione</h3>
+          <p>Costruisco struttura, sistema visivo e interfacce che danno forma concreta a quella lettura.</p>
+        </div>
+        <div class="method-step" data-time="9">
+          <span class="idx mono">04</span>
+          <h3 class="display">Comunicazione</h3>
+          <p>Il progetto prende vita: dal file al mondo, pronto per essere letto, usato, capito.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap" id="work">
+  <div class="section-head">
+    <h2 class="display">Progetti selezionati</h2>
+    <span class="count mono" id="workCount"></span>
+  </div>
+
+  <div id="workList"></div>
+</main>
+
+<section class="wrap prints-section" id="extra">
+  <div class="section-head">
+    <h2 class="display">Faccio anche questo</h2>
+    <span class="count mono">Stampe disegnate a mano</span>
+  </div>
+  <p class="prints-intro" data-reveal>Tra un progetto e l'altro, disegno. Una selezione di stampe pensate per esistere anche fuori dallo schermo: scorri o seleziona una copertina per vederla meglio.</p>
+
+  <div class="prints-carousel">
+    <button class="carousel-arrow prev" id="printsPrev" aria-label="Stampa precedente">←</button>
+    <div class="prints-track" id="printsTrack">
+      <div class="print-card active" style="background:linear-gradient(150deg,#3a2f0e,#0d0d0b)">
+        <span class="print-label mono">Studio di forme</span>
+      </div>
+      <div class="print-card" style="background:linear-gradient(150deg,#1c2a1a,#0d0d0b)">
+        <span class="print-label mono">Serie botanica</span>
+      </div>
+      <div class="print-card" style="background:linear-gradient(150deg,#2b1712,#0d0d0b)">
+        <span class="print-label mono">Poster sperimentale</span>
+      </div>
+      <div class="print-card" style="background:linear-gradient(150deg,#101f2b,#0d0d0b)">
+        <span class="print-label mono">Ritratti minimi</span>
+      </div>
+      <div class="print-card" style="background:linear-gradient(150deg,#241028,#0d0d0b)">
+        <span class="print-label mono">Composizione tipografica</span>
+      </div>
+      <div class="print-card" style="background:linear-gradient(150deg,#2a2010,#0d0d0b)">
+        <span class="print-label mono">Studio cromatico</span>
+      </div>
+    </div>
+    <button class="carousel-arrow next" id="printsNext" aria-label="Stampa successiva">→</button>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <p class="mono" style="color:var(--text-dim); font-size:13px; margin-bottom:18px;">Hai un progetto in mente?</p>
+    <h2 class="contact-big display"><a href="#" id="footerEmail"></a></h2>
+    <div class="footer-bottom">
+      <span id="footerCopy"></span>
+      <div class="socials mono" id="footerSocials"></div>
+    </div>
+  </div>
+</footer>
+
+<script src="dati-sito.js"></script>
+<script src="strumenti-data.js"></script>
+<script src="progetti/progetti-data.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>

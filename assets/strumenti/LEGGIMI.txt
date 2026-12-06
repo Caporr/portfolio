@@ -1,0 +1,17 @@
+Carica qui le immagini (o i video) dei 4 strumenti, con questi nomi
+esatti (devono corrispondere a quello scritto in strumenti-data.js):
+
+  blender.jpg
+  adobe.jpg
+  rhino.jpg
+  procreate.jpg
+
+Puoi usare anche un video al posto di una foto: rinomina il file
+con estensione .mp4 invece di .jpg (es. blender.mp4) e aggiorna il
+percorso corrispondente in strumenti-data.js.
+
+Dimensioni consigliate: quadrate, 1000 x 1000 px, peso max ~300 KB
+per le foto (~3-4 MB se usi un video breve in loop).
+
+Finché non carichi un file, il riquadro mostra automaticamente
+"Immagine in arrivo" al posto suo — nessun errore.
